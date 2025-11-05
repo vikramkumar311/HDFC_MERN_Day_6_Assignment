@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Movie App</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search movies..." />
+        </div>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <section class="results-section">
+                <h2 id="resultsTitle">Popular Movies</h2>
+                <div id="statusMessage" class="status-message"></div>
+                <div id="movieGrid" class="movie-grid"></div>
+            </section>
+
+            <section class="favorites-section">
+                <h2>Favorites</h2>
+                <div id="favoritesGrid" class="movie-grid"></div>
+                <div id="favoritesEmpty" class="empty-message" style="display: none;">
+                    No favorites yet. Add movies to your favorites!
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>
